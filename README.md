@@ -1,0 +1,1 @@
+Complete Rivyou assignment scaffold with JWT auth, product search, CSV import and tests.
